@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main(){
+    int i,n;
+    scanf("%d",&i);
+    if(i%2==0){
+        printf("%d is an even integer",i);
+        }
+        else{
+            printf("%d is an odd integer",i);
+        }
+}
